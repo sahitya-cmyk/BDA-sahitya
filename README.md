@@ -1,4 +1,4 @@
-# SAHITYA KOTLA
+## Name: SAHITYA KOTLA
 # url to BDA594 class:
 Links to BDA594 class: [https://sdsu.instructure.com/courses/186022]
 # Definition of Big Data:
